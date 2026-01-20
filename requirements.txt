@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+numpy
+pyaudio
+faster-whisper
+openai
+python-dotenv
